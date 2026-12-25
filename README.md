@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W114](previewimage.png)
 
+## History
+
+The six-cylinder W114 and its W115 companion made their debut in January 1968. The suffix */8* used to identify the new model year gave the cars their German nickname, *Strich-Acht*. The clean sides, upright headlamps and compact tail marked a clear departure from the Fintails.
+
+In October 1968 Mercedes-Benz added a coupé. It retained the saloon’s wheelbase, giving it unusually long proportions for a two-door car. Lowering the side windows opened the entire space between the windscreen and the rear roof pillar. The **250 CE** introduced electronically controlled Bosch D-Jetronic petrol injection to the range and produced 150 PS.
+
+A new twin-cam six arrived in 1972. In the 280 and 280 C it used a carburettor, while the 280 E and 280 CE received fuel injection and developed 185 PS. The four models brought the same engine family to both the saloon and coupé.
+
 ## Installation
 
 1. [Download 900000114.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W114/raw/refs/heads/main/production/900000114.zip).
