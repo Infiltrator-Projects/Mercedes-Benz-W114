@@ -31,14 +31,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63030 0.69997 2.25652",
-        "$LIGHT_FORWARD 0.63030 0.69997 2.25652",
-        "$LIGHT_BLINKER -0.78986 0.70097 2.20867",
-        "$LIGHT_BLINKER 0.78986 0.70097 2.20867",
-        "$LIGHT_BACKWARD -0.56291 0.68495 -2.27194",
-        "$LIGHT_BACKWARD 0.56291 0.68495 -2.27194",
-        "$LIGHT_BLINKER -0.75716 0.68495 -2.29956",
-        "$LIGHT_BLINKER 0.75716 0.68495 -2.29956",
+        "$LIGHT_FORWARD -0.69900 0.70200 2.24700",
+        "$LIGHT_FORWARD 0.69900 0.70200 2.24700",
+        "$LIGHT_BLINKER -0.70000 0.82900 2.25000",
+        "$LIGHT_BLINKER 0.70000 0.82900 2.25000",
+        "$LIGHT_BACKWARD -0.62600 0.62100 -2.24900",
+        "$LIGHT_BACKWARD 0.62600 0.62100 -2.24900",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.23700",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.23700",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.23533 -2.28674",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -73,8 +73,8 @@
         "length": 4.68,
         "height": 1.44,
         "axle_z": [
-          1.495,
-          -1.255
+          1.576,
+          -1.174
         ],
         "wheel_radius": 0.3255,
         "track_half": [
@@ -100,14 +100,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63030 0.69997 2.25652",
-        "$LIGHT_FORWARD 0.63030 0.69997 2.25652",
-        "$LIGHT_BLINKER -0.78986 0.70097 2.20867",
-        "$LIGHT_BLINKER 0.78986 0.70097 2.20867",
-        "$LIGHT_BACKWARD -0.56291 0.68495 -2.27194",
-        "$LIGHT_BACKWARD 0.56291 0.68495 -2.27194",
-        "$LIGHT_BLINKER -0.75716 0.68495 -2.29956",
-        "$LIGHT_BLINKER 0.75716 0.68495 -2.29956",
+        "$LIGHT_FORWARD -0.69900 0.70200 2.24700",
+        "$LIGHT_FORWARD 0.69900 0.70200 2.24700",
+        "$LIGHT_BLINKER -0.70000 0.82900 2.25000",
+        "$LIGHT_BLINKER 0.70000 0.82900 2.25000",
+        "$LIGHT_BACKWARD -0.62600 0.62100 -2.24900",
+        "$LIGHT_BACKWARD 0.62600 0.62100 -2.24900",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.23700",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.23700",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.23533 -2.28674",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -142,8 +142,8 @@
         "length": 4.68,
         "height": 1.44,
         "axle_z": [
-          1.495,
-          -1.255
+          1.576,
+          -1.174
         ],
         "wheel_radius": 0.3255,
         "track_half": [
@@ -169,14 +169,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63030 0.69997 2.25652",
-        "$LIGHT_FORWARD 0.63030 0.69997 2.25652",
-        "$LIGHT_BLINKER -0.78986 0.70097 2.20867",
-        "$LIGHT_BLINKER 0.78986 0.70097 2.20867",
-        "$LIGHT_BACKWARD -0.56291 0.68495 -2.27194",
-        "$LIGHT_BACKWARD 0.56291 0.68495 -2.27194",
-        "$LIGHT_BLINKER -0.75716 0.68495 -2.29956",
-        "$LIGHT_BLINKER 0.75716 0.68495 -2.29956",
+        "$LIGHT_FORWARD -0.69900 0.70200 2.24700",
+        "$LIGHT_FORWARD 0.69900 0.70200 2.24700",
+        "$LIGHT_BLINKER -0.70000 0.82900 2.25000",
+        "$LIGHT_BLINKER 0.70000 0.82900 2.25000",
+        "$LIGHT_BACKWARD -0.62600 0.62100 -2.24900",
+        "$LIGHT_BACKWARD 0.62600 0.62100 -2.24900",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.23700",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.23700",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.23533 -2.28674",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -211,8 +211,8 @@
         "length": 4.68,
         "height": 1.44,
         "axle_z": [
-          1.495,
-          -1.255
+          1.576,
+          -1.174
         ],
         "wheel_radius": 0.3255,
         "track_half": [
@@ -238,14 +238,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63030 0.69997 2.25652",
-        "$LIGHT_FORWARD 0.63030 0.69997 2.25652",
-        "$LIGHT_BLINKER -0.78986 0.70097 2.20867",
-        "$LIGHT_BLINKER 0.78986 0.70097 2.20867",
-        "$LIGHT_BACKWARD -0.56291 0.68495 -2.27194",
-        "$LIGHT_BACKWARD 0.56291 0.68495 -2.27194",
-        "$LIGHT_BLINKER -0.75716 0.68495 -2.29956",
-        "$LIGHT_BLINKER 0.75716 0.68495 -2.29956",
+        "$LIGHT_FORWARD -0.69900 0.70200 2.24700",
+        "$LIGHT_FORWARD 0.69900 0.70200 2.24700",
+        "$LIGHT_BLINKER -0.70000 0.82900 2.25000",
+        "$LIGHT_BLINKER 0.70000 0.82900 2.25000",
+        "$LIGHT_BACKWARD -0.62600 0.62100 -2.24900",
+        "$LIGHT_BACKWARD 0.62600 0.62100 -2.24900",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.23700",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.23700",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.23533 -2.28674",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -280,8 +280,8 @@
         "length": 4.68,
         "height": 1.44,
         "axle_z": [
-          1.495,
-          -1.255
+          1.576,
+          -1.174
         ],
         "wheel_radius": 0.3255,
         "track_half": [
@@ -307,14 +307,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63030 0.69997 2.25652",
-        "$LIGHT_FORWARD 0.63030 0.69997 2.25652",
-        "$LIGHT_BLINKER -0.78986 0.70097 2.20867",
-        "$LIGHT_BLINKER 0.78986 0.70097 2.20867",
-        "$LIGHT_BACKWARD -0.56291 0.68495 -2.27194",
-        "$LIGHT_BACKWARD 0.56291 0.68495 -2.27194",
-        "$LIGHT_BLINKER -0.75716 0.68495 -2.29956",
-        "$LIGHT_BLINKER 0.75716 0.68495 -2.29956",
+        "$LIGHT_FORWARD -0.69900 0.70200 2.24700",
+        "$LIGHT_FORWARD 0.69900 0.70200 2.24700",
+        "$LIGHT_BLINKER -0.70000 0.82900 2.25000",
+        "$LIGHT_BLINKER 0.70000 0.82900 2.25000",
+        "$LIGHT_BACKWARD -0.62600 0.62100 -2.24900",
+        "$LIGHT_BACKWARD 0.62600 0.62100 -2.24900",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.23700",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.23700",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.23533 -2.28674",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -349,8 +349,8 @@
         "length": 4.68,
         "height": 1.44,
         "axle_z": [
-          1.495,
-          -1.255
+          1.576,
+          -1.174
         ],
         "wheel_radius": 0.3255,
         "track_half": [
@@ -376,14 +376,14 @@
         "$RESOURCE_CAPACITY 8",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63030 0.69997 2.57152",
-        "$LIGHT_FORWARD 0.63030 0.69997 2.57152",
-        "$LIGHT_BLINKER -0.78986 0.70097 2.52367",
-        "$LIGHT_BLINKER 0.78986 0.70097 2.52367",
-        "$LIGHT_BACKWARD -0.56291 0.68495 -2.58694",
-        "$LIGHT_BACKWARD 0.56291 0.68495 -2.58694",
-        "$LIGHT_BLINKER -0.75716 0.68495 -2.61456",
-        "$LIGHT_BLINKER 0.75716 0.68495 -2.61456",
+        "$LIGHT_FORWARD -0.69900 0.70200 2.56200",
+        "$LIGHT_FORWARD 0.69900 0.70200 2.56200",
+        "$LIGHT_BLINKER -0.70000 0.82900 2.56500",
+        "$LIGHT_BLINKER 0.70000 0.82900 2.56500",
+        "$LIGHT_BACKWARD -0.62600 0.62100 -2.56400",
+        "$LIGHT_BACKWARD 0.62600 0.62100 -2.56400",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.55200",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.55200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.23533 -2.60174",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -418,8 +418,8 @@
         "length": 5.31,
         "height": 1.44,
         "axle_z": [
-          1.81,
-          -1.57
+          1.891,
+          -1.489
         ],
         "wheel_radius": 0.3335,
         "track_half": [
@@ -443,14 +443,14 @@
         "$AVAILABLE 1968 1972",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63030 0.67858 2.25652",
-        "$LIGHT_FORWARD 0.63030 0.67858 2.25652",
-        "$LIGHT_BLINKER -0.78986 0.67955 2.20867",
-        "$LIGHT_BLINKER 0.78986 0.67955 2.20867",
-        "$LIGHT_BACKWARD -0.56291 0.66402 -2.27194",
-        "$LIGHT_BACKWARD 0.56291 0.66402 -2.27194",
-        "$LIGHT_BLINKER -0.75716 0.66402 -2.29956",
-        "$LIGHT_BLINKER 0.75716 0.66402 -2.29956",
+        "$LIGHT_FORWARD -0.69900 0.70200 2.24700",
+        "$LIGHT_FORWARD 0.69900 0.70200 2.24700",
+        "$LIGHT_BLINKER -0.70000 0.82900 2.25000",
+        "$LIGHT_BLINKER 0.70000 0.82900 2.25000",
+        "$LIGHT_BACKWARD -0.62600 0.62100 -2.24900",
+        "$LIGHT_BACKWARD 0.62600 0.62100 -2.24900",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.23700",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.23700",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.22814 -2.28674",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -476,8 +476,8 @@
         "length": 4.68,
         "height": 1.396,
         "axle_z": [
-          1.495,
-          -1.255
+          1.558,
+          -1.192
         ],
         "wheel_radius": 0.3155,
         "track_half": [
@@ -501,14 +501,14 @@
         "$AVAILABLE 1972 1976",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63030 0.67858 2.25652",
-        "$LIGHT_FORWARD 0.63030 0.67858 2.25652",
-        "$LIGHT_BLINKER -0.78986 0.67955 2.20867",
-        "$LIGHT_BLINKER 0.78986 0.67955 2.20867",
-        "$LIGHT_BACKWARD -0.56291 0.66402 -2.27194",
-        "$LIGHT_BACKWARD 0.56291 0.66402 -2.27194",
-        "$LIGHT_BLINKER -0.75716 0.66402 -2.29956",
-        "$LIGHT_BLINKER 0.75716 0.66402 -2.29956",
+        "$LIGHT_FORWARD -0.69900 0.70200 2.24700",
+        "$LIGHT_FORWARD 0.69900 0.70200 2.24700",
+        "$LIGHT_BLINKER -0.70000 0.82900 2.25000",
+        "$LIGHT_BLINKER 0.70000 0.82900 2.25000",
+        "$LIGHT_BACKWARD -0.62600 0.62100 -2.24900",
+        "$LIGHT_BACKWARD 0.62600 0.62100 -2.24900",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.23700",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.23700",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.22814 -2.28674",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -534,8 +534,8 @@
         "length": 4.68,
         "height": 1.396,
         "axle_z": [
-          1.495,
-          -1.255
+          1.558,
+          -1.192
         ],
         "wheel_radius": 0.3155,
         "track_half": [
@@ -559,14 +559,14 @@
         "$AVAILABLE 1968 1972",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63030 0.67858 2.25652",
-        "$LIGHT_FORWARD 0.63030 0.67858 2.25652",
-        "$LIGHT_BLINKER -0.78986 0.67955 2.20867",
-        "$LIGHT_BLINKER 0.78986 0.67955 2.20867",
-        "$LIGHT_BACKWARD -0.56291 0.66402 -2.27194",
-        "$LIGHT_BACKWARD 0.56291 0.66402 -2.27194",
-        "$LIGHT_BLINKER -0.75716 0.66402 -2.29956",
-        "$LIGHT_BLINKER 0.75716 0.66402 -2.29956",
+        "$LIGHT_FORWARD -0.69900 0.70200 2.24700",
+        "$LIGHT_FORWARD 0.69900 0.70200 2.24700",
+        "$LIGHT_BLINKER -0.70000 0.82900 2.25000",
+        "$LIGHT_BLINKER 0.70000 0.82900 2.25000",
+        "$LIGHT_BACKWARD -0.62600 0.62100 -2.24900",
+        "$LIGHT_BACKWARD 0.62600 0.62100 -2.24900",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.23700",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.23700",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.22814 -2.28674",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -592,8 +592,8 @@
         "length": 4.68,
         "height": 1.396,
         "axle_z": [
-          1.495,
-          -1.255
+          1.558,
+          -1.192
         ],
         "wheel_radius": 0.3155,
         "track_half": [
@@ -617,14 +617,14 @@
         "$AVAILABLE 1972 1976",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63030 0.67858 2.25652",
-        "$LIGHT_FORWARD 0.63030 0.67858 2.25652",
-        "$LIGHT_BLINKER -0.78986 0.67955 2.20867",
-        "$LIGHT_BLINKER 0.78986 0.67955 2.20867",
-        "$LIGHT_BACKWARD -0.56291 0.66402 -2.27194",
-        "$LIGHT_BACKWARD 0.56291 0.66402 -2.27194",
-        "$LIGHT_BLINKER -0.75716 0.66402 -2.29956",
-        "$LIGHT_BLINKER 0.75716 0.66402 -2.29956",
+        "$LIGHT_FORWARD -0.69900 0.70200 2.24700",
+        "$LIGHT_FORWARD 0.69900 0.70200 2.24700",
+        "$LIGHT_BLINKER -0.70000 0.82900 2.25000",
+        "$LIGHT_BLINKER 0.70000 0.82900 2.25000",
+        "$LIGHT_BACKWARD -0.62600 0.62100 -2.24900",
+        "$LIGHT_BACKWARD 0.62600 0.62100 -2.24900",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.23700",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.23700",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.22814 -2.28674",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -650,8 +650,8 @@
         "length": 4.68,
         "height": 1.396,
         "axle_z": [
-          1.495,
-          -1.255
+          1.558,
+          -1.192
         ],
         "wheel_radius": 0.3155,
         "track_half": [
@@ -675,14 +675,14 @@
         "$AVAILABLE 1972 1976",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.63030 0.67858 2.25652",
-        "$LIGHT_FORWARD 0.63030 0.67858 2.25652",
-        "$LIGHT_BLINKER -0.78986 0.67955 2.20867",
-        "$LIGHT_BLINKER 0.78986 0.67955 2.20867",
-        "$LIGHT_BACKWARD -0.56291 0.66402 -2.27194",
-        "$LIGHT_BACKWARD 0.56291 0.66402 -2.27194",
-        "$LIGHT_BLINKER -0.75716 0.66402 -2.29956",
-        "$LIGHT_BLINKER 0.75716 0.66402 -2.29956",
+        "$LIGHT_FORWARD -0.69900 0.70200 2.24700",
+        "$LIGHT_FORWARD 0.69900 0.70200 2.24700",
+        "$LIGHT_BLINKER -0.70000 0.82900 2.25000",
+        "$LIGHT_BLINKER 0.70000 0.82900 2.25000",
+        "$LIGHT_BACKWARD -0.62600 0.62100 -2.24900",
+        "$LIGHT_BACKWARD 0.62600 0.62100 -2.24900",
+        "$LIGHT_BLINKER -0.74800 0.64000 -2.23700",
+        "$LIGHT_BLINKER 0.74800 0.64000 -2.23700",
         "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.22814 -2.28674",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -708,8 +708,8 @@
         "length": 4.68,
         "height": 1.396,
         "axle_z": [
-          1.495,
-          -1.255
+          1.558,
+          -1.192
         ],
         "wheel_radius": 0.3155,
         "track_half": [

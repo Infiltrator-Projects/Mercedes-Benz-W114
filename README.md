@@ -14,8 +14,8 @@ A new twin-cam six arrived in 1972. In the 280 and 280 C it used a carburettor, 
 
 ## Installation
 
-1. [Download 900000114.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W114/raw/refs/heads/main/production/900000114.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000114.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W114/raw/refs/heads/main/production/900000114.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000114/workshopconfig.ini`.
 
 ## Vehicles
