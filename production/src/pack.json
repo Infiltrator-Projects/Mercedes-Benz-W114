@@ -1,0 +1,1043 @@
+{
+  "id": "900000114",
+  "repo": "Mercedes-Benz-W114",
+  "pack": "W114",
+  "series": 114,
+  "brand": "MB",
+  "mark": "W114",
+  "title": "Mercedes-Benz W114",
+  "note": "Mercedes-Benz W114 covers 11 configurations with in-game availability spanning 1968–1976. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W114 covers 11 configurations with in-game availability spanning 1968–1976. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 6,
+  "vehicles": {
+    "w114_230_6": {
+      "name": "Mercedes-Benz 230.6 (W114)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 230.6 (W114)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 175",
+        "$MOVEMENT_POWER_KW 88",
+        "$MOVEMENT_EMPTY_WEIGHT 1.400",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1968 1976",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.63030 0.69997 2.25652",
+        "$LIGHT_FORWARD 0.63030 0.69997 2.25652",
+        "$LIGHT_BLINKER -0.78986 0.70097 2.20867",
+        "$LIGHT_BLINKER 0.78986 0.70097 2.20867",
+        "$LIGHT_BACKWARD -0.56291 0.68495 -2.27194",
+        "$LIGHT_BACKWARD 0.56291 0.68495 -2.27194",
+        "$LIGHT_BLINKER -0.75716 0.68495 -2.29956",
+        "$LIGHT_BLINKER 0.75716 0.68495 -2.29956",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.23533 -2.28674",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 15,
+      "speed": 175,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "gears": [
+        47.95,
+        83.9,
+        137.84,
+        175.0
+      ],
+      "dimensions": {
+        "length": 4.68,
+        "height": 1.44,
+        "axle_z": [
+          1.495,
+          -1.255
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7502,
+          0.7294
+        ],
+        "tyre_width": 0.19821
+      }
+    },
+    "w114_250_1968": {
+      "name": "Mercedes-Benz 250 (W114)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 250 (W114)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 180",
+        "$MOVEMENT_POWER_KW 96",
+        "$MOVEMENT_EMPTY_WEIGHT 1.410",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1968 1972",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.63030 0.69997 2.25652",
+        "$LIGHT_FORWARD 0.63030 0.69997 2.25652",
+        "$LIGHT_BLINKER -0.78986 0.70097 2.20867",
+        "$LIGHT_BLINKER 0.78986 0.70097 2.20867",
+        "$LIGHT_BACKWARD -0.56291 0.68495 -2.27194",
+        "$LIGHT_BACKWARD 0.56291 0.68495 -2.27194",
+        "$LIGHT_BLINKER -0.75716 0.68495 -2.29956",
+        "$LIGHT_BLINKER 0.75716 0.68495 -2.29956",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.23533 -2.28674",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 15,
+      "speed": 180,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "gears": [
+        49.32,
+        86.3,
+        141.78,
+        180.0
+      ],
+      "dimensions": {
+        "length": 4.68,
+        "height": 1.44,
+        "axle_z": [
+          1.495,
+          -1.255
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7502,
+          0.7294
+        ],
+        "tyre_width": 0.19821
+      }
+    },
+    "w114_250_1972": {
+      "name": "Mercedes-Benz 250 (W114)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 250 (W114)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 180",
+        "$MOVEMENT_POWER_KW 96",
+        "$MOVEMENT_EMPTY_WEIGHT 1.430",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1972 1976",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.63030 0.69997 2.25652",
+        "$LIGHT_FORWARD 0.63030 0.69997 2.25652",
+        "$LIGHT_BLINKER -0.78986 0.70097 2.20867",
+        "$LIGHT_BLINKER 0.78986 0.70097 2.20867",
+        "$LIGHT_BACKWARD -0.56291 0.68495 -2.27194",
+        "$LIGHT_BACKWARD 0.56291 0.68495 -2.27194",
+        "$LIGHT_BLINKER -0.75716 0.68495 -2.29956",
+        "$LIGHT_BLINKER 0.75716 0.68495 -2.29956",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.23533 -2.28674",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 15,
+      "speed": 180,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "gears": [
+        49.32,
+        86.3,
+        141.78,
+        180.0
+      ],
+      "dimensions": {
+        "length": 4.68,
+        "height": 1.44,
+        "axle_z": [
+          1.495,
+          -1.255
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7502,
+          0.7294
+        ],
+        "tyre_width": 0.19821
+      }
+    },
+    "w114_280": {
+      "name": "Mercedes-Benz 280 (W114)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 280 (W114)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 190",
+        "$MOVEMENT_POWER_KW 118",
+        "$MOVEMENT_EMPTY_WEIGHT 1.450",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1972 1976",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.63030 0.69997 2.25652",
+        "$LIGHT_FORWARD 0.63030 0.69997 2.25652",
+        "$LIGHT_BLINKER -0.78986 0.70097 2.20867",
+        "$LIGHT_BLINKER 0.78986 0.70097 2.20867",
+        "$LIGHT_BACKWARD -0.56291 0.68495 -2.27194",
+        "$LIGHT_BACKWARD 0.56291 0.68495 -2.27194",
+        "$LIGHT_BLINKER -0.75716 0.68495 -2.29956",
+        "$LIGHT_BLINKER 0.75716 0.68495 -2.29956",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.23533 -2.28674",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 15,
+      "speed": 190,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "gears": [
+        52.05,
+        91.1,
+        149.66,
+        190.0
+      ],
+      "dimensions": {
+        "length": 4.68,
+        "height": 1.44,
+        "axle_z": [
+          1.495,
+          -1.255
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7502,
+          0.7294
+        ],
+        "tyre_width": 0.19821
+      }
+    },
+    "w114_280e": {
+      "name": "Mercedes-Benz 280 E (W114)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 280 E (W114)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 136",
+        "$MOVEMENT_EMPTY_WEIGHT 1.470",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1972 1976",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.63030 0.69997 2.25652",
+        "$LIGHT_FORWARD 0.63030 0.69997 2.25652",
+        "$LIGHT_BLINKER -0.78986 0.70097 2.20867",
+        "$LIGHT_BLINKER 0.78986 0.70097 2.20867",
+        "$LIGHT_BACKWARD -0.56291 0.68495 -2.27194",
+        "$LIGHT_BACKWARD 0.56291 0.68495 -2.27194",
+        "$LIGHT_BLINKER -0.75716 0.68495 -2.29956",
+        "$LIGHT_BLINKER 0.75716 0.68495 -2.29956",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.23533 -2.28674",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 15,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "gears": [
+        54.79,
+        95.89,
+        157.53,
+        200.0
+      ],
+      "dimensions": {
+        "length": 4.68,
+        "height": 1.44,
+        "axle_z": [
+          1.495,
+          -1.255
+        ],
+        "wheel_radius": 0.3255,
+        "track_half": [
+          0.7502,
+          0.7294
+        ],
+        "tyre_width": 0.19821
+      }
+    },
+    "v114_230": {
+      "name": "Mercedes-Benz 230 (V114)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 230 (V114)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 165",
+        "$MOVEMENT_POWER_KW 88",
+        "$MOVEMENT_EMPTY_WEIGHT 1.700",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1968 1976",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 8",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.63030 0.69997 2.57152",
+        "$LIGHT_FORWARD 0.63030 0.69997 2.57152",
+        "$LIGHT_BLINKER -0.78986 0.70097 2.52367",
+        "$LIGHT_BLINKER 0.78986 0.70097 2.52367",
+        "$LIGHT_BACKWARD -0.56291 0.68495 -2.58694",
+        "$LIGHT_BACKWARD 0.56291 0.68495 -2.58694",
+        "$LIGHT_BLINKER -0.75716 0.68495 -2.61456",
+        "$LIGHT_BLINKER 0.75716 0.68495 -2.61456",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.23533 -2.60174",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 15,
+      "speed": 165,
+      "siren": false,
+      "paint": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "gears": [
+        45.21,
+        79.11,
+        129.97,
+        165.0
+      ],
+      "dimensions": {
+        "length": 5.31,
+        "height": 1.44,
+        "axle_z": [
+          1.81,
+          -1.57
+        ],
+        "wheel_radius": 0.3335,
+        "track_half": [
+          0.7448,
+          0.7215
+        ],
+        "tyre_width": 0.19821
+      }
+    },
+    "c114_250c_1968": {
+      "name": "Mercedes-Benz 250 C (C114)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 250 C (C114)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 180",
+        "$MOVEMENT_POWER_KW 96",
+        "$MOVEMENT_EMPTY_WEIGHT 1.420",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1968 1972",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.63030 0.67858 2.25652",
+        "$LIGHT_FORWARD 0.63030 0.67858 2.25652",
+        "$LIGHT_BLINKER -0.78986 0.67955 2.20867",
+        "$LIGHT_BLINKER 0.78986 0.67955 2.20867",
+        "$LIGHT_BACKWARD -0.56291 0.66402 -2.27194",
+        "$LIGHT_BACKWARD 0.56291 0.66402 -2.27194",
+        "$LIGHT_BLINKER -0.75716 0.66402 -2.29956",
+        "$LIGHT_BLINKER 0.75716 0.66402 -2.29956",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.22814 -2.28674",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 180,
+      "siren": false,
+      "paint": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "gears": [
+        26.943,
+        69.64,
+        121.369,
+        180
+      ],
+      "dimensions": {
+        "length": 4.68,
+        "height": 1.396,
+        "axle_z": [
+          1.495,
+          -1.255
+        ],
+        "wheel_radius": 0.3155,
+        "track_half": [
+          0.7502,
+          0.7294
+        ],
+        "tyre_width": 0.19821
+      }
+    },
+    "c114_250c_1972": {
+      "name": "Mercedes-Benz 250 C (C114)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 250 C (C114)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 180",
+        "$MOVEMENT_POWER_KW 96",
+        "$MOVEMENT_EMPTY_WEIGHT 1.450",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1972 1976",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.63030 0.67858 2.25652",
+        "$LIGHT_FORWARD 0.63030 0.67858 2.25652",
+        "$LIGHT_BLINKER -0.78986 0.67955 2.20867",
+        "$LIGHT_BLINKER 0.78986 0.67955 2.20867",
+        "$LIGHT_BACKWARD -0.56291 0.66402 -2.27194",
+        "$LIGHT_BACKWARD 0.56291 0.66402 -2.27194",
+        "$LIGHT_BLINKER -0.75716 0.66402 -2.29956",
+        "$LIGHT_BLINKER 0.75716 0.66402 -2.29956",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.22814 -2.28674",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 180,
+      "siren": false,
+      "paint": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "gears": [
+        26.943,
+        69.64,
+        121.369,
+        180
+      ],
+      "dimensions": {
+        "length": 4.68,
+        "height": 1.396,
+        "axle_z": [
+          1.495,
+          -1.255
+        ],
+        "wheel_radius": 0.3155,
+        "track_half": [
+          0.7502,
+          0.7294
+        ],
+        "tyre_width": 0.19821
+      }
+    },
+    "c114_250ce": {
+      "name": "Mercedes-Benz 250 CE (C114)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 250 CE (C114)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 185",
+        "$MOVEMENT_POWER_KW 110",
+        "$MOVEMENT_EMPTY_WEIGHT 1.450",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1968 1972",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.63030 0.67858 2.25652",
+        "$LIGHT_FORWARD 0.63030 0.67858 2.25652",
+        "$LIGHT_BLINKER -0.78986 0.67955 2.20867",
+        "$LIGHT_BLINKER 0.78986 0.67955 2.20867",
+        "$LIGHT_BACKWARD -0.56291 0.66402 -2.27194",
+        "$LIGHT_BACKWARD 0.56291 0.66402 -2.27194",
+        "$LIGHT_BLINKER -0.75716 0.66402 -2.29956",
+        "$LIGHT_BLINKER 0.75716 0.66402 -2.29956",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.22814 -2.28674",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 185,
+      "siren": false,
+      "paint": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "gears": [
+        27.692,
+        71.575,
+        124.74,
+        185
+      ],
+      "dimensions": {
+        "length": 4.68,
+        "height": 1.396,
+        "axle_z": [
+          1.495,
+          -1.255
+        ],
+        "wheel_radius": 0.3155,
+        "track_half": [
+          0.7502,
+          0.7294
+        ],
+        "tyre_width": 0.19821
+      }
+    },
+    "c114_280c": {
+      "name": "Mercedes-Benz 280 C (C114)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 280 C (C114)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 190",
+        "$MOVEMENT_POWER_KW 118",
+        "$MOVEMENT_EMPTY_WEIGHT 1.460",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1972 1976",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.63030 0.67858 2.25652",
+        "$LIGHT_FORWARD 0.63030 0.67858 2.25652",
+        "$LIGHT_BLINKER -0.78986 0.67955 2.20867",
+        "$LIGHT_BLINKER 0.78986 0.67955 2.20867",
+        "$LIGHT_BACKWARD -0.56291 0.66402 -2.27194",
+        "$LIGHT_BACKWARD 0.56291 0.66402 -2.27194",
+        "$LIGHT_BLINKER -0.75716 0.66402 -2.29956",
+        "$LIGHT_BLINKER 0.75716 0.66402 -2.29956",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.22814 -2.28674",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 190,
+      "siren": false,
+      "paint": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "gears": [
+        28.44,
+        73.509,
+        128.111,
+        190
+      ],
+      "dimensions": {
+        "length": 4.68,
+        "height": 1.396,
+        "axle_z": [
+          1.495,
+          -1.255
+        ],
+        "wheel_radius": 0.3155,
+        "track_half": [
+          0.7502,
+          0.7294
+        ],
+        "tyre_width": 0.19821
+      }
+    },
+    "c114_280ce": {
+      "name": "Mercedes-Benz 280 CE (C114)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 280 CE (C114)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 136",
+        "$MOVEMENT_EMPTY_WEIGHT 1.480",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1972 1976",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.63030 0.67858 2.25652",
+        "$LIGHT_FORWARD 0.63030 0.67858 2.25652",
+        "$LIGHT_BLINKER -0.78986 0.67955 2.20867",
+        "$LIGHT_BLINKER 0.78986 0.67955 2.20867",
+        "$LIGHT_BACKWARD -0.56291 0.66402 -2.27194",
+        "$LIGHT_BACKWARD 0.56291 0.66402 -2.27194",
+        "$LIGHT_BLINKER -0.75716 0.66402 -2.29956",
+        "$LIGHT_BLINKER 0.75716 0.66402 -2.29956",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.43408 0.22814 -2.28674",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "gears": [
+        29.937,
+        77.378,
+        134.854,
+        200
+      ],
+      "dimensions": {
+        "length": 4.68,
+        "height": 1.396,
+        "axle_z": [
+          1.495,
+          -1.255
+        ],
+        "wheel_radius": 0.3155,
+        "track_half": [
+          0.7502,
+          0.7294
+        ],
+        "tyre_width": 0.19821
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "b6995b",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "7": {
+      "rgb": "637d8a",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "8": {
+      "rgb": "704533",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "9": {
+      "rgb": "1d2331",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "10": {
+      "rgb": "8ea49e",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "11": {
+      "rgb": "f1f3eb",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "12": {
+      "rgb": "714250",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "13": {
+      "rgb": "423c35",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "14": {
+      "rgb": "a6b9cb",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "15": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "16": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "17": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "18": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "19": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "20": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "21": {
+      "rgb": "b6995b",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "22": {
+      "rgb": "637d8a",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "23": {
+      "rgb": "704533",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "24": {
+      "rgb": "1d2331",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "25": {
+      "rgb": "8ea49e",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "26": {
+      "rgb": "f1f3eb",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "27": {
+      "rgb": "714250",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "28": {
+      "rgb": "423c35",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "29": {
+      "rgb": "a6b9cb",
+      "service": 0,
+      "seams": [
+        0.29,
+        0.486,
+        0.747
+      ]
+    },
+    "30": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "31": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "32": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "33": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "34": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    },
+    "35": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.307,
+        0.638
+      ]
+    }
+  }
+}
